@@ -1,0 +1,13 @@
+WITH:
+    VAL1 20
+    VAL2 30
+    VAL3 10
+    RESTA 100
+DO:
+    LDA VAL1
+    ADD VAL2
+    ADD VAL3
+    OUT
+    SUB RESTA
+    OUT
+    HLT
